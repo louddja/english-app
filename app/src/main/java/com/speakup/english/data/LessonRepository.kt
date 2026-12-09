@@ -2,7 +2,7 @@ package com.speakup.english.data
 
 import android.content.Context
 
-/** Charge les unités depuis app/src/main/assets/content/*.json. */
+/** Charge les unités : un fichier .json par unité dans app/src/main/assets/content. */
 class LessonRepository(private val context: Context) {
 
     fun loadUnits(): List<CourseUnit> {
