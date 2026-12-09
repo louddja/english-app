@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Signature : ne jamais committer le keystore ni ses secrets
+*.jks
+*.keystore
+keystore-base64.txt

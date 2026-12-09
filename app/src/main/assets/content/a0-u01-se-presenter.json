@@ -1,0 +1,60 @@
+{
+  "id": "a0-u01",
+  "level": "A0",
+  "title": "Se présenter",
+  "subtitle": "Saluer, dire son nom, d'où l'on vient, demander comment ça va",
+  "lessons": [
+    {
+      "id": "a0-u01-l1",
+      "title": "Saluer",
+      "exercises": [
+        { "type": "listen_choose", "id": "a0-u01-l1-e1", "audio": "Hello!", "choices": ["Bonjour !", "Au revoir !", "Merci !"], "answer": 0 },
+        { "type": "speak", "id": "a0-u01-l1-e2", "text": "Hello!", "translation": "Bonjour !", "tip": "Le « h » de hello s'entend : un petit souffle, comme quand tu embues une vitre." },
+        { "type": "listen_choose", "id": "a0-u01-l1-e3", "audio": "Good morning.", "choices": ["Bonne nuit.", "Bonjour (le matin).", "Bon après-midi."], "answer": 1 },
+        { "type": "listen_choose", "id": "a0-u01-l1-e4", "audio": "Goodbye!", "choices": ["Salut !", "Merci beaucoup !", "Au revoir !"], "answer": 2 },
+        { "type": "reorder", "id": "a0-u01-l1-e5", "prompt": "Merci beaucoup.", "answer": "Thank you very much.", "distractors": ["please", "good"] },
+        { "type": "speak", "id": "a0-u01-l1-e6", "text": "Thank you.", "translation": "Merci.", "tip": "« th » : le bout de la langue entre les dents, et tu souffles. Pas « tank you » ni « sank you »." },
+        { "type": "listen_choose", "id": "a0-u01-l1-e7", "audio": "Good night.", "choices": ["Bonne nuit.", "Bonsoir.", "Bonjour."], "answer": 0, "tip": "Good night se dit en partant ou avant de dormir ; pour saluer le soir, on dit good evening." }
+      ]
+    },
+    {
+      "id": "a0-u01-l2",
+      "title": "Je m'appelle…",
+      "exercises": [
+        { "type": "listen_choose", "id": "a0-u01-l2-e1", "audio": "My name is Anna.", "choices": ["Je m'appelle Anna.", "Voici Anna.", "Anna est mon amie."], "answer": 0 },
+        { "type": "speak", "id": "a0-u01-l2-e2", "text": "My name is Tom.", "translation": "Je m'appelle Tom.", "tip": "name se prononce « néïm », avec un m bien fermé à la fin." },
+        { "type": "listen_choose", "id": "a0-u01-l2-e3", "audio": "What's your name?", "choices": ["Comment vas-tu ?", "Comment t'appelles-tu ?", "D'où viens-tu ?"], "answer": 1 },
+        { "type": "reorder", "id": "a0-u01-l2-e4", "prompt": "Comment t'appelles-tu ?", "answer": "What is your name?", "distractors": ["my", "are"] },
+        { "type": "reorder", "id": "a0-u01-l2-e5", "prompt": "Je suis étudiant.", "answer": "I am a student.", "distractors": ["is", "the"], "tip": "En anglais, on met « a » devant un métier : I am a student, I am a doctor." },
+        { "type": "speak", "id": "a0-u01-l2-e6", "text": "Nice to meet you.", "translation": "Enchanté(e).", "tip": "meet = « miit », voyelle longue. Ne la confonds pas avec « mitt »." },
+        { "type": "listen_choose", "id": "a0-u01-l2-e7", "audio": "I am a teacher.", "choices": ["Je suis professeur.", "J'ai un professeur.", "Je suis étudiant."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "a0-u01-l3",
+      "title": "D'où viens-tu ?",
+      "exercises": [
+        { "type": "listen_choose", "id": "a0-u01-l3-e1", "audio": "Where are you from?", "choices": ["Où vas-tu ?", "D'où viens-tu ?", "Où es-tu ?"], "answer": 1 },
+        { "type": "speak", "id": "a0-u01-l3-e2", "text": "Where are you from?", "translation": "D'où viens-tu ?", "tip": "La question se termine par from : la préposition reste à la fin en anglais." },
+        { "type": "reorder", "id": "a0-u01-l3-e3", "prompt": "Je viens du Sénégal.", "answer": "I am from Senegal.", "distractors": ["in", "you"] },
+        { "type": "listen_choose", "id": "a0-u01-l3-e4", "audio": "I live in Paris.", "choices": ["Je viens de Paris.", "J'aime Paris.", "J'habite à Paris."], "answer": 2, "tip": "live (« liv », voyelle courte) = habiter ; leave (« liiv », voyelle longue) = partir." },
+        { "type": "speak", "id": "a0-u01-l3-e5", "text": "I am from France.", "translation": "Je viens de France." },
+        { "type": "reorder", "id": "a0-u01-l3-e6", "prompt": "J'habite au Canada.", "answer": "I live in Canada.", "distractors": ["from", "am"] },
+        { "type": "listen_choose", "id": "a0-u01-l3-e7", "audio": "She is from Morocco.", "choices": ["Elle vient du Maroc.", "Il vient du Maroc.", "Elle habite au Maroc."], "answer": 0, "tip": "she = elle, he = il. Écoute bien le « sh » au début." }
+      ]
+    },
+    {
+      "id": "a0-u01-l4",
+      "title": "Comment ça va ?",
+      "exercises": [
+        { "type": "listen_choose", "id": "a0-u01-l4-e1", "audio": "How are you?", "choices": ["Qui es-tu ?", "Comment ça va ?", "Quel âge as-tu ?"], "answer": 1 },
+        { "type": "speak", "id": "a0-u01-l4-e2", "text": "How are you?", "translation": "Comment ça va ?" },
+        { "type": "listen_choose", "id": "a0-u01-l4-e3", "audio": "I'm fine, thank you.", "choices": ["Je vais bien, merci.", "Je suis fatigué, merci.", "Ça ne va pas."], "answer": 0 },
+        { "type": "reorder", "id": "a0-u01-l4-e4", "prompt": "Je vais bien, et toi ?", "answer": "I am fine, and you?", "distractors": ["is", "how"] },
+        { "type": "speak", "id": "a0-u01-l4-e5", "text": "I'm fine, thank you. And you?", "translation": "Je vais bien, merci. Et toi ?" },
+        { "type": "reorder", "id": "a0-u01-l4-e6", "prompt": "Ravi de te rencontrer.", "answer": "Nice to meet you.", "distractors": ["for", "see"] },
+        { "type": "speak", "id": "a0-u01-l4-e7", "text": "Hello, my name is Anna. I am from Canada.", "translation": "Bonjour, je m'appelle Anna. Je viens du Canada." }
+      ]
+    }
+  ]
+}
